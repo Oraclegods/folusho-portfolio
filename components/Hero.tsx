@@ -30,15 +30,21 @@ export default function Hero() {
           </button>
         </div>
       </div>
-
+       
       {/* Right Content (Image) */}
       <div className="relative w-72 h-84 md:w-96 md:h-[450px]">
         {/* The Frame around the image */}
         <div className="absolute inset-0 border-2 border-gray-700 rounded-2xl transform translate-x-4 translate-y-4"></div>
         <div className="relative w-full h-full rounded-2xl overflow-hidden border border-gray-800 bg-gray-900">
-          {/* Replace '/profile.jpg' with your actual image path later */}
+          {/* Replace '/profile_image.jpg' with your actual image path later */}
           <div className="w-full h-full flex items-center justify-center text-gray-500">
-             [Profile Image Placeholder]
+             <Image 
+             src="/images/profile_image.png" // Change this to your actual file name
+             alt="Folusho Sanni"
+             fill
+             priority // This tells Next.js to load this image first
+             className="object-cover transition-transform duration-500 hover:scale-105"
+            />
           </div>
         </div>
       </div>
